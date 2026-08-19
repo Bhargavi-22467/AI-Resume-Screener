@@ -1,62 +1,81 @@
 # 🤖 AI Resume Screening & Smart Candidate Ranking System
 
-> An AI-powered resume screening system that uses Natural Language Processing (NLP), semantic similarity, skill matching, and weighted scoring to analyze and rank multiple candidates against a given job description.
+> An AI-powered resume screening and candidate ranking system that uses Natural Language Processing (NLP), semantic similarity, skill matching, experience analysis, education verification, and weighted scoring to assist recruiters in shortlisting candidates.
 
 ---
 
-## 📌 Overview
+## 📌 Table of Contents
 
-Recruiters often receive hundreds of resumes for a single job opening. Manually reviewing every resume can be time-consuming and inefficient.
-
-The **AI Resume Screening & Smart Candidate Ranking System** is designed to automate the initial stage of the recruitment process.
-
-The application allows a recruiter to:
-
-- Enter a job description
-- Specify required technical skills
-- Set minimum experience requirements
-- Select required educational qualifications
-- Upload multiple PDF resumes
-- Automatically extract resume information
-- Identify candidate skills
-- Compare resumes with the job description
-- Measure semantic similarity using AI embeddings
-- Calculate an overall candidate score
-- Rank candidates automatically
-- Identify matched and missing skills
-- Filter candidates based on score
-- Download the final screening report as CSV
-
-The system is intended as an **AI-assisted screening tool** to support human recruiters, not to replace human decision-making.
+1. [Project Overview](#-project-overview)
+2. [Problem Statement](#-problem-statement)
+3. [Proposed Solution](#-proposed-solution)
+4. [Project Objectives](#-project-objectives)
+5. [Key Features](#-key-features)
+6. [How the System Works](#-how-the-system-works)
+7. [System Workflow](#-system-workflow)
+8. [System Architecture](#-system-architecture)
+9. [Technologies Used](#-technologies-used)
+10. [AI and ML Concepts Used](#-ai-and-ml-concepts-used)
+11. [Project Structure](#-project-structure)
+12. [File-by-File Explanation](#-file-by-file-explanation)
+13. [Scoring Methodology](#-scoring-methodology)
+14. [Semantic Similarity](#-semantic-similarity)
+15. [Skill Matching](#-skill-matching)
+16. [Candidate Ranking](#-candidate-ranking)
+17. [Recommendation System](#-recommendation-system)
+18. [Application Interface](#-application-interface)
+19. [Installation](#-installation)
+20. [Running the Project](#-running-the-project)
+21. [How to Use the Application](#-how-to-use-the-application)
+22. [Example Job Description](#-example-job-description)
+23. [Example Required Skills](#-example-required-skills)
+24. [Example Output](#-example-output)
+25. [Understanding the Final Score](#-understanding-the-final-score)
+26. [Sample Candidate Analysis](#-sample-candidate-analysis)
+27. [Advantages](#-advantages)
+28. [Limitations](#-limitations)
+29. [Future Enhancements](#-future-enhancements)
+30. [Testing](#-testing)
+31. [Troubleshooting](#-troubleshooting)
+32. [Security and Privacy](#-security-and-privacy)
+33. [Ethical Considerations](#-ethical-considerations)
+34. [Learning Outcomes](#-learning-outcomes)
+35. [Use Cases](#-use-cases)
+36. [Project Scope](#-project-scope)
+37. [Viva Questions and Answers](#-viva-questions-and-answers)
+38. [Conclusion](#-conclusion)
+39. [Author](#-author)
+40. [License](#-license)
 
 ---
 
-# 🎯 Project Objectives
+# 📖 Project Overview
 
-The main objectives of this project are:
+The **AI Resume Screening & Smart Candidate Ranking System** is an AI-assisted web application designed to automate the initial stage of the recruitment process.
 
-1. Automate the initial resume screening process.
-2. Reduce the time required for manual resume analysis.
-3. Extract useful information from PDF resumes.
-4. Identify technical skills present in candidate resumes.
-5. Compare candidate resumes with job descriptions.
-6. Use semantic NLP to understand related meanings in text.
-7. Calculate a comprehensive candidate score.
-8. Rank candidates according to job relevance.
-9. Provide an interactive web-based dashboard.
-10. Generate a downloadable candidate screening report.
+Recruiters often receive hundreds of resumes for a single job position. Manually reading and comparing every resume can consume a significant amount of time.
+
+This project provides a solution by automatically analyzing uploaded resumes and comparing them against a given job description.
+
+The system extracts useful information from resumes, identifies technical skills, analyzes experience and education, and measures the semantic similarity between the candidate's resume and the job description.
+
+After processing the information, the system calculates a final weighted score and ranks all candidates.
 
 ---
 
-# ✨ Key Features
+# ❗ Problem Statement
 
-## 📄 1. Multiple Resume Upload
+Traditional resume screening has several challenges:
 
-Recruiters can upload multiple PDF resumes at the same time.
+- Large numbers of resumes need to be reviewed.
+- Manual screening takes considerable time.
+- Recruiters may overlook suitable candidates.
+- Comparing candidates consistently can be difficult.
+- Searching for required technical skills manually is inefficient.
+- Different candidates may use different terms for similar skills.
+- A simple keyword search cannot always understand the meaning of text.
+
+For example, a job description may require:
 
 ```text
-Resume 1.pdf
-Resume 2.pdf
-Resume 3.pdf
-Resume 4.pdf
-...
+Machine Learning
