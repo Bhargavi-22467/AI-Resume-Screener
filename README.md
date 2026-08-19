@@ -1,115 +1,62 @@
-# 🤖 AI Resume Screening & Smart Ranking System
+# 🤖 AI Resume Screening & Smart Candidate Ranking System
 
-An AI-powered resume screening and candidate ranking system built using Python, NLP, Machine Learning, and Streamlit.
-
-The system analyzes multiple PDF resumes against a given job description and ranks candidates based on technical skills, semantic similarity, work experience, and educational qualifications.
+> An AI-powered resume screening system that uses Natural Language Processing (NLP), semantic similarity, skill matching, and weighted scoring to analyze and rank multiple candidates against a given job description.
 
 ---
 
-## 📌 Project Overview
+## 📌 Overview
 
-Recruiters often need to analyze a large number of resumes for a single job opening. Manually reviewing every resume can be time-consuming and inefficient.
+Recruiters often receive hundreds of resumes for a single job opening. Manually reviewing every resume can be time-consuming and inefficient.
 
-This project provides an AI-assisted solution that automatically:
+The **AI Resume Screening & Smart Candidate Ranking System** is designed to automate the initial stage of the recruitment process.
 
-- Extracts text from PDF resumes
-- Extracts candidate information
-- Identifies technical skills
-- Handles common skill aliases
-- Calculates work experience
-- Checks educational qualifications
-- Calculates semantic similarity between the resume and job description
-- Generates a weighted candidate score
-- Ranks candidates
-- Shows matched and missing skills
-- Provides candidate filtering
-- Generates a downloadable screening report
+The application allows a recruiter to:
 
-The system is designed as an **AI-assisted screening tool** and not as an autonomous hiring decision system.
+- Enter a job description
+- Specify required technical skills
+- Set minimum experience requirements
+- Select required educational qualifications
+- Upload multiple PDF resumes
+- Automatically extract resume information
+- Identify candidate skills
+- Compare resumes with the job description
+- Measure semantic similarity using AI embeddings
+- Calculate an overall candidate score
+- Rank candidates automatically
+- Identify matched and missing skills
+- Filter candidates based on score
+- Download the final screening report as CSV
+
+The system is intended as an **AI-assisted screening tool** to support human recruiters, not to replace human decision-making.
 
 ---
 
-# 🎯 Objectives
+# 🎯 Project Objectives
 
 The main objectives of this project are:
 
 1. Automate the initial resume screening process.
-2. Reduce the time required for manual resume comparison.
+2. Reduce the time required for manual resume analysis.
 3. Extract useful information from PDF resumes.
-4. Compare resumes with job descriptions using NLP.
-5. Identify matching and missing technical skills.
-6. Use semantic similarity to understand related text.
-7. Calculate a weighted candidate score.
-8. Rank candidates based on their suitability.
-9. Provide an easy-to-use web interface.
-10. Export the screening results as a CSV report.
+4. Identify technical skills present in candidate resumes.
+5. Compare candidate resumes with job descriptions.
+6. Use semantic NLP to understand related meanings in text.
+7. Calculate a comprehensive candidate score.
+8. Rank candidates according to job relevance.
+9. Provide an interactive web-based dashboard.
+10. Generate a downloadable candidate screening report.
 
 ---
 
-# ✨ Features
+# ✨ Key Features
 
-## 📄 Resume Upload
+## 📄 1. Multiple Resume Upload
 
-Upload multiple PDF resumes simultaneously.
-
-## 📝 Job Description Input
-
-Enter:
-
-- Job title
-- Job description
-- Required skills
-- Minimum experience
-- Required education
-
-## 🔍 Resume Text Extraction
-
-The system extracts text from uploaded PDF resumes using PyPDF2.
-
-## 🧠 Skill Extraction
-
-The system identifies technical skills such as:
-
-- Python
-- Java
-- SQL
-- Machine Learning
-- Deep Learning
-- NLP
-- Computer Vision
-- Pandas
-- NumPy
-- Scikit-learn
-- TensorFlow
-- PyTorch
-- Git
-- GitHub
-- Docker
-- AWS
-- Azure
-- React
-- Flask
-- Django
-- FastAPI
-- Streamlit
-- Power BI
-- Tableau
-
-## 🔄 Skill Alias Matching
-
-The system recognizes common aliases.
-
-Examples:
+Recruiters can upload multiple PDF resumes at the same time.
 
 ```text
-ML → Machine Learning
-
-NLP → Natural Language Processing
-
-sklearn → Scikit-learn
-
-ReactJS → React
-
-PowerBI → Power BI
-
-AWS → Amazon Web Services
+Resume 1.pdf
+Resume 2.pdf
+Resume 3.pdf
+Resume 4.pdf
+...
